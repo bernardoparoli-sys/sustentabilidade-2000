@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <!-- Meta tags são informações importantes para o navegador e para dispositivos móveis (responsividade) -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futuro Sustentável</title>
+    <!-- Link para o arquivo CSS (estilos) que criaremos depois -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO DO SITE (MENU) -->
+    <header>
+        <nav class="menu">
+            <!-- O logotipo/marca do site -->
+            <div class="logo">🌱 Futuro Sustentável</div>
+            <!-- Lista do menu. O 'href' é um link para uma seção com o mesmo 'id' -->
+            <ul class="menu-lista">
+                <li><a href="#capa">Capa</a></li>
+                <li><a href="#desafio">Desafio</a></li>
+                <li><a href="#solucoes">Soluções</a></li>
+                <li><a href="#tecnologia">Tecnologia</a></li>
+                <li><a href="#acoes">Ações</a></li>
+                <li><a href="#conclusao">Conclusão</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL DO SITE -->
+    <main>
+
+        <!-- 1. SEÇÃO CAPA -->
+        <section id="capa" class="secao capa">
+            <div class="conteudo">
+                <h1>Futuro Sustentável</h1>
+                <h2>Equilíbrio entre Produção e Meio Ambiente</h2>
+                <p>Um estudo sobre como podemos crescer sem destruir o nosso planeta.</p>
+            </div>
+        </section>
+
+        <!-- 2. SEÇÃO DESAFIO -->
+        <section id="desafio" class="secao">
+            <div class="conteudo">
+                <h2>O Grande Desafio</h2>
+                <!-- Usando bullet points (lista não ordenada) como nos slides -->
+                <ul class="lista-bullets">
+                    <li>🌍 A população mundial não para de crescer.</li>
+                    <li>🏭 A produção precisa aumentar para atender a demanda.</li>
+                    <li>🌳 O modelo atual de produção esgota os recursos naturais.</li>
+                    <li>💨 Precisamos produzir mais, poluindo menos.</li>
+                </ul>
+                <p>Como equilibrar essa equação?</p>
+            </div>
+        </section>
+
+        <!-- 3. SEÇÃO SOLUÇÕES -->
+        <section id="solucoes" class="secao">
+            <div class="conteudo">
+                <h2>Soluções Sustentáveis</h2>
+                <ul class="lista-bullets">
+                    <li>♻️ **Economia Circular:** Repensar, reduzir, reutilizar e reciclar.</li>
+                    <li>🔋 **Energias Renováveis:** Solar, eólica e biomassa substituindo combustíveis fósseis.</p></li>
+                    <li>🌱 **Agricultura Regenerativa:** Técnicas que recuperam o solo e sequestram carbono.</li>
+                    <li>🏗️ **Construção Verde:** Prédios que produzem a própria energia e reaproveitam água.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 4. SEÇÃO TECNOLOGIA -->
+        <section id="tecnologia" class="secao">
+            <div class="conteudo">
+                <h2>Tecnologia a Favor do Planeta</h2>
+                <ul class="lista-bullets">
+                    <li>📡 **IoT (Internet das Coisas):** Sensores que monitoram e otimizam o uso de água e energia na indústria.</li>
+                    <li>🤖 **Inteligência Artificial:** Algoritmos que previnem desmatamento e otimizam rotas para reduzir emissões.</li>
+                    <li>🧪 **Materiais Biodegradáveis:** Novos plásticos feitos de plantas que se decompõem rapidamente.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 5. SEÇÃO AÇÕES (COM INTERATIVIDADE) -->
+        <section id="acoes" class="secao">
+            <div class="conteudo">
+                <h2>Pequenas Ações, Grandes Mudanças</h2>
+                <!-- Área onde a interação do JavaScript vai acontecer -->
+                <div class="cards-container">
+                    <!-- Cada card é um "botão" clicável -->
+                    <div class="card-acao" data-mensagem="Que tal começar separando o lixo orgânico do reciclável?">
+                        <h3>Recicle</h3>
+                        <p>Separe seu lixo em casa.</p>
+                    </div>
+                    <div class="card-acao" data-mensagem="Experimente andar de bike uma vez por semana!">
+                        <h3>Use menos o carro</h3>
+                        <p>Prefira transportes limpos.</p>
+                    </div>
+                    <div class="card-acao" data-mensagem="Uma ducha mais rápida economiza litros de água!">
+                        <h3>Economize Água</h3>
+                        <p>Feche a torneira ao escovar os dentes.</p>
+                    </div>
+                </div>
+                <!-- Local onde a mensagem do JavaScript vai aparecer -->
+                <div id="mensagem-interativa" class="mensagem-box">
+                    Clique em um card acima para ver uma dica!
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. SEÇÃO CONCLUSÃO -->
+        <section id="conclusao" class="secao">
+            <div class="conteudo">
+                <h2>Conclusão</h2>
+                <p>O futuro sustentável não é apenas uma possibilidade, é uma necessidade.</p>
+                <p>O equilíbrio entre produção e meio ambiente é alcançado com:</p>
+                 <ul class="lista-bullets">
+                    <li>Inovação tecnológica.</li>
+                    <li>Mudança de hábitos de consumo.</li>
+                    <li>Políticas públicas eficientes.</li>
+                    <li>E a participação de cada um de nós.</li>
+                </ul>
+                <h3>🌿 O futuro depende do que fazemos HOJE.</h3>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Trabalho escolar - 2º Ano Ensino Médio | Futuro Sustentável</p>
+    </footer>
+
+    <!-- Link para o arquivo JavaScript. Deve ficar no final para o site carregar primeiro. -->
+    <script src="script.js"></script>
+</body>
+</html>
